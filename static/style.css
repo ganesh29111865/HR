@@ -1,0 +1,16 @@
+body{
+    font-family:Arial;text-align:center;background-color: aliceblue;
+
+}
+textarea{
+    width:70%;height:150px;padding:10px
+}
+button{
+    padding:10px 25px;background:#2a6cff;color:white;border:none
+}
+.bad{
+    color:red;font-weight:bold
+}
+.good{
+    color:green;font-weight:bold
+}

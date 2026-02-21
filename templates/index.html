@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>HR Bias Detector & Neutralizer</h1>
+
+<form method="post" enctype="multipart/form-data">
+
+<textarea name="text" placeholder="Enter job description here"></textarea>
+<br>
+<input type="file" name="file">
+<br>
+
+<button>Neutral doc</button>
+
+</form>
+
+{% if corrected %}
+<h3>Corrected Text:</h3>
+<p>{{corrected}}</p>
+
+<p>Biased Words: {{words}}</p>
+
+{% if result==1 %}
+<p class="bad">Bias Detected</p>
+{% else %}
+<p class="good">Neutral</p>
+{% endif %}
+{% endif %}
+
+</body>
+</html>
